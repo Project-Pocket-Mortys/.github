@@ -11,6 +11,14 @@
   <img src="https://img.shields.io/github/downloads/Project-Pocket-Mortys/.github/total?style=for-the-badge" alt="Downloads" />
 </p>
 
+---
+
+<h1 align="center">What is Pocket Mortys?</h1>
+
+Pocket Mortys is a mobile role-playing game inspired by the animated series Rick and Morty. Players take on the role of Rick Sanchez, travelling across dimensions to collect, train, and battle different versions of Morty. Each Morty has unique characteristics and abilities, and players can build a team, explore the multiverse, and take part in turn-based battles.
+
+---
+
 ### 👉 **[Official App (Google Play)](https://play.google.com/store/apps/details?id=com.turner.pocketmorties&hl=en)**
 
 ### 👉 **[Official App (Appstore)](https://apps.apple.com/us/app/rick-and-morty-pocket-mortys/id992640880)**
