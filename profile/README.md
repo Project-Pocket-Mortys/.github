@@ -33,8 +33,8 @@ Pocket Mortys is a mobile role-playing game inspired by the animated series Rick
 👉 [Android Version: 2.41.0](https://github.com/Project-Pocket-Mortys/.github/releases/download/V2.41.0/pocket_mortys_v2.41.0.apk)
 - Missing UI features like the Shop icon and displaying currency.
 
-👉 [(OUTDATED) Android Version: 2.40.2](https://github.com/Project-Pocket-Mortys/.github/releases/download/V2.40.2/pocket_mortys_v2.40.2.apk)
-- Has UI features.
+👉 [Android Version: 2.40.2](https://github.com/Project-Pocket-Mortys/.github/releases/download/V2.40.2/pocket_mortys_v2.40.2.apk)
+- Has UI features. Like coupons for mortys if you don't want free items.
 
 👉 [iOS Version: 2.41.0](https://github.com/Project-Pocket-Mortys/.github/releases/download/iOS/pocket_mortys_v2.41.0.ipa)
 - Missing UI features like the Shop icon and displaying currency.
