@@ -530,7 +530,7 @@
   "mpdata": {
     "id": "mpdata",
     "crc": "4099569620",
-    "version": "1050",
+    "version": "1051",
     "url": "https://github.com/Project-Pocket-Mortys/.github/raw/refs/heads/main/AssetBundles/AssetBundle-android_1011-ios_1011__7b175320/Android/mpdata.assetbundle"
   },
   "preload": {
@@ -698,7 +698,7 @@
   "spdata": {
     "id": "spdata",
     "crc": "56704221",
-    "version": "1046",
+    "version": "1047",
     "url": "https://github.com/Project-Pocket-Mortys/.github/raw/refs/heads/main/AssetBundles/AssetBundle-android_1011-ios_1011__7b175320/Android/spdata.assetbundle"
   },
   "text": {
@@ -1248,5 +1248,5 @@
       "psh027"
     ]
   },
-  "version": "1012"
+  "version": "1013"
 }
