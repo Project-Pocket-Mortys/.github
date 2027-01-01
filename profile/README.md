@@ -18,7 +18,7 @@
 Pocket Mortys is a mobile role-playing game inspired by the animated series Rick and Morty. Players take on the role of Rick Sanchez, travelling across dimensions to collect, train, and battle different versions of Morty. Each Morty has unique characteristics and abilities, and players can build a team, explore the multiverse, and take part in turn-based battles.
 
 ---
-### 👉 **[Pocket Mortys (2.40.2 Modified)](https://github.com/Project-Pocket-Mortys/.github/releases/download/V2.40.2-Replaced-Coupon-Purchasing/Pocket-Mortys-V2.40.2-Coupons-With-Currency.apk)**
+### 👉 **[Pocket Mortys (2.40.2)](https://github.com/Project-Pocket-Mortys/.github/releases/download/V2.40.2-Replaced-Coupon-Purchasing/Pocket-Mortys-V2.40.2-Coupons-With-Currency.apk)**
 
 - Achievement Support
 - 32 Bit Support
