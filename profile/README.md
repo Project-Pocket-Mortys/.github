@@ -28,6 +28,7 @@ Pocket Mortys is a mobile role-playing game inspired by the animated series Rick
 - Achievement Support
 - 32 Bit Support
 - Fixed Morty Defense bug
+- Can link account online.
 - Support real-time notifications
 
 👉 [Android Version: 2.40.2](https://github.com/Project-Pocket-Mortys/.github/releases/download/V2.40.2/pocket_mortys_v2.40.2.apk)
