@@ -38,7 +38,7 @@ Pocket Mortys is a mobile role-playing game inspired by the animated series Rick
 - Missing UI features like the Shop icon and displaying currency. Everything is free in this version.
 
 👉 [iOS Version: 2.41.0](https://github.com/Project-Pocket-Mortys/.github/releases/download/iOS/pocket_mortys_v2.41.0.ipa)
-- Missing UI features like the Shop icon and displaying currency.
+- Missing UI features like the Shop icon and displaying currency. Everything is free in this version.
 
 Works on:
 - 📱 Android phones & iPhone
