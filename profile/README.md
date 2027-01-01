@@ -11,7 +11,9 @@
 <!-- <img src="https://img.shields.io/github/downloads/Project-Pocket-Mortys/.github/total?style=for-the-badge" alt="Downloads" /> -->
 </p>
 
----
+<h3 align="center">
+  👉 <a href="https://discord.com/invite/jd4EBwxUt6">Discord</a> 👈
+</h3>
 
 <h1 align="center">What is Pocket Mortys?</h1>
 
